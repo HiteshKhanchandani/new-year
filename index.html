@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#13070d">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>A message from Hitesh</title>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+<script src="languages.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<main id="experience">
+<section id="apology" class="scene apology active" aria-labelledby="apology-heading">
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="apology-inner">
+    <h1 id="apology-heading" tabindex="-1">I AM VERY SORRY!</h1>
+    <div class="heart-wrap">
+      <canvas id="heart" width="2880" height="2640" role="img" aria-label="A red heart made of 2,026 apologies in 60 languages"></canvas>
+      <div class="heart-light" aria-hidden="true"></div>
+    </div>
+    <div class="apology-meta">
+      <div class="count" id="sorry-count">0 / 2,026</div>
+      <div class="language-line" id="sorry-language" aria-hidden="true">I'm sorry <span>· English</span></div>
+    </div>
+    <p class="subtitle">Sorry for not understanding your emotions!</p>
+    <button class="action rose" id="to-letter">A message from Hitesh who understands everything but does not worked on it <span class="arrow" aria-hidden="true">→</span></button>
+  </div>
+  <button class="quiet skip" id="skip-heart">Skip animation</button>
+</section>
+<section id="letter" class="scene letter" aria-labelledby="letter-heading" hidden>
+  <div class="petals" aria-hidden="true"></div>
+  <div class="letter-inner">
+    <h1 id="letter-heading" tabindex="-1">A letter from me</h1>
+    <div class="scroll-stage" id="scroll-stage">
+      <button id="ribbon-cut" class="ribbon-cut" aria-label="Cut the ribbon to open the letter">
+        <span class="roll-shadow"></span>
+        <span class="roll-body"><span class="roll-edge left"></span><span class="roll-edge right"></span></span>
+        <span class="ribbon-band"></span>
+        <span class="bow left"></span><span class="bow right"></span><span class="bow-knot"></span>
+        <span class="ribbon-tail left"></span><span class="ribbon-tail right"></span>
+        <span class="cut-icon" aria-hidden="true">✂</span>
+      </button>
+      <p id="cut-hint" class="cut-hint">Tap the ribbon to open your letter</p>
+      <article id="paper" class="paper" hidden>
+        <div class="paper-rod top"></div>
+        <div id="letter-text" class="paper-content" aria-live="off"></div>
+        <div class="paper-rod bottom"></div>
+      </article>
+    </div>
+    <button class="quiet pink-skip" id="skip-letter" hidden>Read the full message</button>
+    <button class="action letter-action" id="to-wish" hidden>a wish from new Hitesh <span class="arrow" aria-hidden="true">→</span></button>
+  </div>
+</section>
+<section id="wish" class="scene wish" aria-labelledby="wish-heading" hidden>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="wish-inner">
+    <h1 id="wish-heading" tabindex="-1">HAPPYYYY<br>NEW YEAR!</h1>
+    <div class="year">2027</div>
+    <div id="wish-count" class="count gold-count">0 / 2,027 wishes</div>
+    <div id="wish-language" class="wish-language" aria-hidden="true">Happy New Year</div>
+    <article class="wish-paper" id="wish-paper" hidden>
+      <div id="wish-text"></div>
+    </article>
+    <button class="quiet gold-skip" id="skip-wish">Skip animation</button>
+    <button class="action gold" id="replay" hidden>Replay from the beginning <span aria-hidden="true">↺</span></button>
+  </div>
+</section>
+</main>
+<noscript>This greeting uses JavaScript. Please enable it to open the letter and watch the animations.</noscript>
+</body>
+</html>
